@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JINJER - Urban Wear</title>
+  <link rel="icon" type="image/png" href="img/jinjer-icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav id="navbar">
+      <button class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="menu" id="nav-menu">
+
+        <li><a href="Para-el.html">PARA EL</a></li>
+        <li><a href="Para-ella.html">PARA ELLA</a></li>
+        
+      </ul>
+
+      <div class="logo-container">
+        <a href="index.html">
+          <img src="img/JINGER-LOGO.png" alt="JINJER Logo" class="logo" />
+        </a>
+      </div>
+      <div class="nav-right">
+
+        <ul class="icons">
+          <a href="Acerca de Nosotros.html" class="btn-about">ACERCA DE</a>
+
+          <div class="search-container">
+            <button id="search-toggle" title="Buscar">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <li><a href="Login.html" id="user-icon" class="fa-solid fa-user"></a></li>
+          <li id="logout-btn" style="display: none;">
+            <a href="index.html" title="Cerrar sesión">
+              <i class="fa-solid fa-right-from-bracket"></i>
+            </a>
+          </li>
+
+          <li id="admin-panel" style="display: none;">
+            <a href="admin/dashboard.html" title="Panel de administrador">
+              <i class="fa-solid fa-user-shield"></i>
+            </a>
+          </li>
+
+          <li id="icono-carrito-wrapper" style="position: relative;">
+            <a id="abrir-carrito" class="fa-solid fa-cart-shopping"></a>
+            <span id="contador-carrito">0</span>
+          </li>
+
+
+          <li id="toggle-dark-mode" title="Modo oscuro/claro">
+            <i class="fa-solid fa-moon"></i>
+          </li>
+        </ul>
+
+      </div>
+
+    </nav>
+    <!-- Sección de búsqueda oculta -->
+    <section id="search-section" class="search-section">
+      <input type="text" placeholder="¿Qué estás buscando?" />
+    </section>
+  </header>
+    <!-- Sidebar del carrito -->
+    <aside class="sidebar-carrito" id="sidebar-carrito">
+      <div class="sidebar-header">
+          <h2>Tu Carrito</h2>
+          <button class="cerrar-carrito" id="cerrar-carrito">&times;</button>
+      </div>
+
+      <div class="contenido-carrito" id="contenido-carrito">
+          <!-- Aquí se insertarán dinámicamente los items del carrito -->
+      </div>
+
+      <div class="sidebar-footer">
+          <p>Total: $<span id="total-carrito">0.00</span></p>
+          <button class="btn finalizar-compra" id="finalizar-compra">Finalizar Compra</button>
+      </div>
+  </aside>
+
+  <main id="main-index">
+
+    <div id="particles-js"></div>
+
+    <section class="carousel">
+      <div class="carousel-track" id="carouselTrack">
+        <img src="img/April_8th_Desktop_Preview.webp" alt="Imagen 1" />
+        <img src="img/Banner_2_076a3e1f-2d73-49c8-ba90-9bd4e4937608.webp" alt="Imagen 2" />
+        <img src="img/March_28th_Launch_-_DESKTOP_2.webp" alt="Imagen 3" />
+        <img src="img/v2-coming-soon-11-april-for-her.webp" alt="Imagen 4" />
+        <img src="img/April_8th_Desktop_Preview.webp" alt="Imagen 1" />
+        <img src="img/Banner_2_076a3e1f-2d73-49c8-ba90-9bd4e4937608.webp" alt="Imagen 2" />
+        <img src="img/March_28th_Launch_-_DESKTOP_2.webp" alt="Imagen 3" />
+        <img src="img/v2-coming-soon-11-april-for-her.webp" alt="Imagen 4" />
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <section class="product-grid" id="product-grid">
+      <!-- Aquí se cargarán los productos desde JS -->
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="#">Preguntas Frecuentes</a></li>
+          <li><a href="#">Devoluciones</a></li>
+          <li><a href="#">Contáctanos</a></li>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#">Buscar</a></li>
+          <li><a href="#">Todos los productos</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Envíos</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="Acerca de Nosotros.html">Nuestra Historia</a></li>
+          <li><a href="#">Reseñas</a></li>
+          <li><a href="#">Carreras</a></li>
+          <li><a href="perfil.html">Mi Cuenta</a></li>
+        </ul>
+      </div>
+      <div class="footer-column newsletter">
+        <h4>Únete a JINJER</h4>
+        <p>Recibe actualizaciones, descuentos y novedades exclusivas.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Tu correo electrónico" required />
+          <button type="submit">Suscribirme</button>
+        </form>
+      </div>
+      <div class="footer-column about-jinjer">
+        <h4>Sobre JINJER</h4>
+        <p>
+          JINJER es una marca de ropa urbana nacida en el corazón de la ciudad. Cada prenda es diseñada pensando en vos
+          y en los detalles que realmente importan. No seguimos tendencias, las creamos. Nuestro enfoque no es producir
+          en masa, sino ofrecer piezas únicas que expresen actitud, estilo y esencia.
+        </p>
+        <p>
+          ¿Tenés preguntas? <br />
+          <a href="tel:+17862068764" class="footer-phone">📞 (591) 727-772345</a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-extra">
+      <div class="social-currency">
+        <div class="social-icons1">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <div class="payment">
+          <div class="currency-selector">
+            <label for="currency">Moneda:</label>
+            <div class="currency-dropdown">
+              <img id="currency-flag" src="https://flagcdn.com/w40/us.png" alt="Bandera" />
+              <select id="currency">
+                <option value="USD" data-flag="us">USD ($) - Estados Unidos</option>
+                <option value="BOB" data-flag="bo">BOB (Bs.) - Bolivia</option>
+              </select>
+            </div>
+          </div>
+          <div class="payment-methods">
+            <span>Métodos de pago:</span>
+            <div class="payment-icons">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" />
+              <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 - <strong>JINJER</strong> | Urban Wear</p>
+    </div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="js/Fondo_PARTICULAS.js"></script>
+</body>
+
+</html>
